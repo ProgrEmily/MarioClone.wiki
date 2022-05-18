@@ -18,6 +18,7 @@ This method works great for spritesheets in which every sprite is the same size,
 - making every sprite 32x32 pixels large, meaning we could fit a maximum of 64 enemy sprites on a sheet (doable, but not ideal), and would require further manipulation of the sprites to cut out the unused, unnecessary parts.  
 - making every sprite 16x16, and constructing the other sprites out of smaller sub-sprites, which somewhat defeats the ease-of-use benefits of indexing in the first place.  
 - adding borderlines between sprites, which aside from looking clunky on a sheet, also reduces the available space for sprites.  
+  
 Every solution presented here has some drawback that the benefits of such a system don't justify - especially considering that once placed into memory, these sprites will be contained in easily accessible objects regardless of what method was used to instantiate them.
 
 ## Animation
