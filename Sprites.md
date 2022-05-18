@@ -1,0 +1,1 @@
+[template page, will use to document custom sprite class]
