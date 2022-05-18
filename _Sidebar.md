@@ -1,7 +1,10 @@
-- [Home](https://github.com/EmmaStittAIE/MarioClone/wiki)
-    - [Audio](https://github.com/EmmaStittAIE/MarioClone/wiki/Audio)
-        - [Music](https://github.com/EmmaStittAIE/MarioClone/wiki/Music)
-        - [SFX](https://github.com/EmmaStittAIE/MarioClone/wiki/SFX)
-    - [Sprites](https://github.com/EmmaStittAIE/MarioClone/wiki/Sprites)  
-        - [Spritesheets](https://github.com/EmmaStittAIE/MarioClone/wiki/Spritesheet)
-    - [Text](https://github.com/EmmaStittAIE/MarioClone/wiki/Text)
+- Audio
+    - [Music](https://github.com/EmmaStittAIE/MarioClone/wiki/Music)
+    - [SFX](https://github.com/EmmaStittAIE/MarioClone/wiki/SFX)
+- Sprites
+    - [Sprite Class](https://github.com/EmmaStittAIE/MarioClone/wiki/Sprites)
+    - [Spritesheets](https://github.com/EmmaStittAIE/MarioClone/wiki/Spritesheet)
+- UI
+    - [HUD](https://github.com/EmmaStittAIE/MarioClone/wiki/HUD)
+        - [Text](https://github.com/EmmaStittAIE/MarioClone/wiki/Text)
+        - [Icons](https://github.com/EmmaStittAIE/MarioClone/wiki/Icon)
