@@ -2,7 +2,7 @@
     - [Music](https://github.com/EmmaStittAIE/MarioClone/wiki/Music)
     - [SFX](https://github.com/EmmaStittAIE/MarioClone/wiki/SFX)
 - Sprites
-    - [Sprite Class](https://github.com/EmmaStittAIE/MarioClone/wiki/Sprites)
+    - [Sprite Class](https://github.com/EmmaStittAIE/MarioClone/wiki/Sprite-Class)
     - [Spritesheets](https://github.com/EmmaStittAIE/MarioClone/wiki/Spritesheet)
 - UI
     - [HUD](https://github.com/EmmaStittAIE/MarioClone/wiki/HUD)
