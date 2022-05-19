@@ -22,11 +22,3 @@ This method works great for spritesheets in which every sprite is the same size,
 - adding borderlines between sprites, which aside from looking clunky on a sheet, also reduces the available space for sprites.  
   
 Every solution presented here has some drawback that the benefits of such a system don't justify - especially considering that once placed into memory, these sprites will be contained in easily accessible objects regardless of what method was used to instantiate them.
-
-## Animation
-Another consequence of this approach is that animation is exceptionally easy to represent. An animation file in this framework consists of initial information, such as the default frame-rate and other relevant information, followed by the "indexes" of the sprites used in the animation. For example, the player's run animation at 10fps could be represented as:  
-`10 ... |16 0 16 16| |32 0 16 16| |48 0 16 16| |64 0 16 16|`  
-or, in binary:  
-`00001010 ... |00010000 00000000 00010000 00010000|00100000 00000000 00010000 00010000|00110000 00000000 00010000 00010000|01000000 00000000 00010000 00010000`  
-  
-Since these values are simply coordinates on the spritesheet that they originate from, it also encourages optimised rendering, sending the GPU the whole spritesheet at once, rather than multiple disconnected images.
