@@ -4,6 +4,7 @@
 - Sprites
     - [Sprite Class](https://github.com/EmmaStittAIE/MarioClone/wiki/Sprite-Class)
     - [Spritesheets](https://github.com/EmmaStittAIE/MarioClone/wiki/Spritesheet)
+    - [Palettes](https://github.com/EmmaStittAIE/MarioClone/wiki/Palettes)
 - UI
     - [HUD](https://github.com/EmmaStittAIE/MarioClone/wiki/HUD)
         - [Text](https://github.com/EmmaStittAIE/MarioClone/wiki/Text)
