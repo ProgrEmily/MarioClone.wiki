@@ -17,6 +17,7 @@ or, in binary:
 ## Initial Values
 As discussed before, a sprite animation will begin with some initial values before the sprite data is described. Those values are as follows:
 - Framerate (uint8): the number of frames of the animation that the program will progress through in one second
+    - If this is 0 and loops, this usually means the program is meant to alter the framerate somehow, like with running speed
 - Flags (byte):
     - Loop: whether or not the animation loops or ends on the final frame
     - Unused bit
