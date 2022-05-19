@@ -19,3 +19,10 @@ As discussed before, a sprite animation will begin with some initial values befo
 - Framerate (uint8): the number of frames of the animation that the program will progress through in one second
 - Flags (byte):
     - Loop: whether or not the animation loops or ends on the final frame
+    - Unused bit
+    - Unused bit
+    - Unused bit
+    - Unused bit
+    - Unused bit
+    - Unused bit
+    - Unused bit
