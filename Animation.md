@@ -20,7 +20,7 @@ As discussed before, a sprite animation will begin with some initial values befo
     - If this is 0 and loops, this usually means the program is meant to alter the framerate somehow, like with running speed
 - Flags (byte):
     - Loop: whether or not the animation loops or ends on the final frame
-    - Unused bit
+    - MustFinish: animation must complete before another can begin
     - Unused bit
     - Unused bit
     - Unused bit
