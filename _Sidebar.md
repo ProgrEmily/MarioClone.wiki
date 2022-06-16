@@ -2,6 +2,3 @@
     - [Spritesheets](https://github.com/EmmaStittAIE/MarioClone/wiki/Spritesheet)
     - [Palettes](https://github.com/EmmaStittAIE/MarioClone/wiki/Palettes)
     - [Animation](https://github.com/EmmaStittAIE/MarioClone/wiki/Animation)
-- Physics
-    - [Timestep](https://github.com/EmmaStittAIE/MarioClone/wiki/Timestep)
-    - [Collision](https://github.com/EmmaStittAIE/MarioClone/wiki/Collision)
