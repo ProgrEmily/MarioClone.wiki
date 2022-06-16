@@ -3,6 +3,8 @@ As a consequence of how spritesheets work in this implementation, animation is e
 `10 128 |16 0 16 16| |32 0 16 16| |48 0 16 16|`  
 or, in binary:  
 `00001010 10000000 |00010000 00000000 00010000 00010000|00100000 00000000 00010000 00010000|00110000 00000000 00010000 00010000|01000000 00000000 00010000 00010000`  
+ 
+In the program itself, these values are baked into the code, entirely due to time constraints and over-scoping. In a finished version, animations would be loaded from files instead.
   
 ## Palette Animations
 Sometimes, the game requires palettes to be switched in quick succession. For this, a different kind of animation is required, as this effect will often happen on top of other sprite animations, such as the player having the invincibility powerup while running.  
